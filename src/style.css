@@ -1,0 +1,304 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f0f4f8;
+  color: #1a1a2e;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  opacity: 0.8;
+  font-size: 1.1rem;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+  margin-bottom: 16px;
+  color: #1a1a2e;
+  border-bottom: 2px solid #e8edf3;
+  padding-bottom: 8px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 3px rgba(74,108,247,0.1);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: #4a6cf7;
+  color: white;
+  width: 100%;
+}
+
+.btn-primary:hover {
+  background: #3b5de7;
+}
+
+.btn-primary:disabled {
+  background: #a0b4f7;
+  cursor: not-allowed;
+}
+
+.error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.result-section {
+  margin-top: 30px;
+}
+
+.overview {
+  background: linear-gradient(135deg, #4a6cf7, #6c63ff);
+  color: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.transport-list, .hotel-list {
+  display: grid;
+  gap: 12px;
+}
+
+.transport-item, .hotel-item {
+  border: 1px solid #e8edf3;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.transport-item h4, .hotel-item h4 {
+  margin-bottom: 4px;
+}
+
+.tag {
+  display: inline-block;
+  background: #e8edf3;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin: 2px;
+}
+
+.day-plan {
+  border: 1px solid #e8edf3;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.day-plan h3 {
+  color: #4a6cf7;
+  margin-bottom: 12px;
+}
+
+.time-block {
+  margin-bottom: 12px;
+}
+
+.time-block h4 {
+  font-size: 0.9rem;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.time-block ul {
+  list-style: none;
+}
+
+.time-block li {
+  padding: 4px 0;
+  font-size: 0.95rem;
+}
+
+.time-block li .time {
+  font-weight: 600;
+  color: #4a6cf7;
+  margin-right: 8px;
+}
+
+.restaurant-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.restaurant-table th,
+.restaurant-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.restaurant-table th {
+  background: #f8f9fc;
+  font-weight: 600;
+  color: #555;
+}
+
+.address-cell {
+  font-size: 0.8rem;
+  color: #666;
+  max-width: 200px;
+}
+
+.attraction-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.attraction-table th,
+.attraction-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.attraction-table th {
+  background: #f8f9fc;
+  font-weight: 600;
+  color: #555;
+}
+
+.cost-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cost-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.cost-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+}
+
+.cost-table .total td {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #4a6cf7;
+  border-top: 2px solid #4a6cf7;
+}
+
+.cost-table .budget td {
+  font-weight: 600;
+}
+
+.tips {
+  background: #fefce8;
+  border: 1px solid #fde68a;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tips li {
+  padding: 4px 0;
+}
+
+.tips li::before {
+  content: "💡 ";
+}
+
+.rating-star {
+  color: #f59e0b;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
